@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HireMaxDigital — Timothy Ogunleye (Max)</title>
+  <meta name="description" content="Portfolio of Timothy Ogunleye (Max) — Website Design & Development, Social Media Marketing, Content Creation, App Development, and E-commerce." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --text:#212529;           /* dark readable text */
+      --muted:#5c6773;          /* muted text */
+      --bg:#ffffff;             /* page background */
+      --soft:#f6f8fb;           /* soft section background */
+      --brand:#0d6efd;          /* Bootstrap primary */
+      --accent:#00c6ff;         /* accent */
+    }
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+    .navbar{background:#fff;border-bottom:1px solid #e9ecef}
+    .hero{
+      background: radial-gradient(1000px 500px at 90% -10%, rgba(0,198,255,.12), transparent 60%),
+                  radial-gradient(900px 450px at -10% 0%, rgba(13,110,253,.10), transparent 60%),
+                  #fff;
+      padding: 72px 0;
+    }
+    .hero .avatar{width:150px;height:150px;border-radius:999px;object-fit:cover;border:4px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.12)}
+    .section-title{font-weight:800;letter-spacing:.2px;margin-bottom:1.25rem}
+    .muted{color:var(--muted)}
+    .card{border:1px solid #eef2f6; border-radius:14px}
+    .card img{height:200px;object-fit:cover}
+    .work-card img{height:210px}
+    .shadow-soft{box-shadow:0 12px 32px rgba(0,0,0,.06)}
+    .badge-skill{background:#eef6ff;color:#0b5ed7;border:1px solid #deebff}
+    footer{background:#f8f9fa;color:#6c757d}
+    a.link-muted{color:#0d6efd;text-decoration:none}
+    a.link-muted:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">HireMaxDigital</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-sm btn-primary ms-lg-3" href="https://wa.me/2347055851094" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-4 text-center">
+          <!-- Replace with Timothy's real photo later if you have it -->
+          <img class="avatar" src="https://images.unsplash.com/photo-1603415526960-f9e146b2a1f9?auto=format&fit=crop&w=400&q=80" alt="Timothy Ogunleye (Max)">
+        </div>
+        <div class="col-lg-8">
+          <h1 class="display-6 fw-800 mb-2">Timothy Ogunleye (Max)</h1>
+          <p class="lead mb-2">Founder, <strong>HireMaxDigital</strong></p>
+          <p class="mb-3">
+            Website Design & Development • Social Media Marketing • Content Creation • App Development • E-commerce
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <span class="badge badge-skill">HTML/CSS/JS</span>
+            <span class="badge badge-skill">Bootstrap</span>
+            <span class="badge badge-skill">WordPress</span>
+            <span class="badge badge-skill">SEO</span>
+            <span class="badge badge-skill">Content Strategy</span>
+            <span class="badge badge-skill">Paid Ads</span>
+          </div>
+          <div class="mt-4 d-flex flex-wrap gap-2">
+            <a class="btn btn-primary px-4" href="#contact">Hire Me</a>
+            <a class="btn btn-outline-primary px-4" href="#work">See Work</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="section-title">About HireMaxDigital</h2>
+      <p class="muted mb-0">
+        I’m <strong>Timothy Ogunleye (Max)</strong>, a digital solutions specialist with <strong>5+ years</strong> of experience helping brands
+        build clean, conversion-focused websites, launch engaging social campaigns, and ship functional app prototypes.
+        My approach is simple: modern design, fast performance, and content that speaks to your customers.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-5" style="background:var(--soft)">
+    <div class="container">
+      <h2 class="section-title text-center">Services</h2>
+      <p class="text-center muted mb-4">Everything you need to plan, build, and grow your digital presence.</p>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-soft">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Website design & development">
+            <div class="card-body">
+              <h5 class="card-title">Website Design & Development</h5>
+              <p class="card-text muted">Responsive, SEO-friendly sites that convert visitors into customers.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-soft">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Social media marketing">
+            <div class="card-body">
+              <h5 class="card-title">Social Media Marketing</h5>
+              <p class="card-text muted">Growth strategies, content calendars, and ad campaigns that get results.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-soft">
+            <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="App development">
+            <div class="card-body">
+              <h5 class="card-title">App Development</h5>
+              <p class="card-text muted">MVPs and prototypes with a clear roadmap from idea to launch.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 shadow-soft">
+            <img src="https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="E-commerce development">
+            <div class="card-body">
+              <h5 class="card-title">E-commerce Development</h5>
+              <p class="card-text muted">Product catalog, secure checkout, payments, and sales optimization.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 shadow-soft">
+            <img src="https://images.unsplash.com/photo-1504691342899-9d1a7f59cd9d?auto=format&fit=crop&w=1200&q=80" class="card-img-top" alt="Content creation">
+            <div class="card-body">
+              <h5 class="card-title">Content Creation</h5>
+              <p class="card-text muted">Brand storytelling, graphics, and short-form video that drives action.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center">Selected Work</h2>
+      <p class="text-center muted mb-4">A few examples (replace with live projects anytime).</p>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card work-card h-100">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="Corporate website">
+            <div class="card-body">
+              <h6 class="fw-semibold mb-1">Corporate Website Revamp</h6>
+              <p class="muted small mb-2">UI/UX • SEO • Performance</p>
+              <a class="link-muted small" href="#" onclick="alert('Add live link later'); return false;">View live →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card work-card h-100">
+            <img src="https://images.unsplash.com/photo-1519337265831-281ec6cc8514?auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="E-commerce storefront">
+            <div class="card-body">
+              <h6 class="fw-semibold mb-1">E-commerce Storefront</h6>
+              <p class="muted small mb-2">Payments • Catalog • Analytics</p>
+              <a class="link-muted small" href="#" onclick="alert('Add live link later'); return false;">View live →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card work-card h-100">
+            <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="Mobile app MVP">
+            <div class="card-body">
+              <h6 class="fw-semibold mb-1">Mobile App MVP</h6>
+              <p class="muted small mb-2">Prototype • API • Auth</p>
+              <a class="link-muted small" href="#" onclick="alert('Add live link later'); return false;">View live →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card work-card h-100">
+            <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="Social media campaign">
+            <div class="card-body">
+              <h6 class="fw-semibold mb-1">Social Media Launch Campaign</h6>
+              <p class="muted small mb-2">Strategy • Content • Ads</p>
+              <a class="link-muted small" href="#" onclick="alert('Add live link later'); return false;">View live →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card work-card h-100">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="Content production">
+            <div class="card-body">
+              <h6 class="fw-semibold mb-1">Content Engine for B2B</h6>
+              <p class="muted small mb-2">Blog • Video • Design</p>
+              <a class="link-muted small" href="#" onclick="alert('Add live link later'); return false;">View live →</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="card work-card h-100">
+            <img src="https://images.unsplash.com/photo-1556742031-c6961e8560b0?auto=format&fit=crop&w=1600&q=80" class="card-img-top" alt="Restaurant website">
+            <div class="card-body">
+              <h6 class="fw-semibold mb-1">Restaurant Ordering Website</h6>
+              <p class="muted small mb-2">Menu • Orders • Delivery</p>
+              <a class="link-muted small" href="#" onclick="alert('Add live link later'); return false;">View live →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5" style="background:var(--soft)">
+    <div class="container">
+      <h2 class="section-title text-center">Contact</h2>
+      <p class="text-center muted mb-4">Let’s talk about your project.</p>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="p-4 bg-white border rounded-3 shadow-soft h-100">
+            <p class="mb-1"><strong>Email:</strong> <a class="link-muted" href="mailto:marketingmax620@gmail.com">marketingmax620@gmail.com</a></p>
+            <p class="mb-3"><strong>WhatsApp:</strong> <a class="link-muted" href="https://wa.me/2347055851094" target="_blank">+234 705 585 1094</a></p>
+            <div class="d-flex gap-2">
+              <a class="btn btn-primary" href="https://wa.me/2347055851094" target="_blank">Chat on WhatsApp</a>
+              <a class="btn btn-outline-primary" href="mailto:marketingmax620@gmail.com">Send Email</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 bg-white border rounded-3 shadow-soft h-100">
+            <h6 class="mb-3">Quick message</h6>
+            <form onsubmit="event.preventDefault(); alert('Thanks! I\'ll get back to you shortly.');">
+              <div class="mb-3"><input class="form-control" placeholder="Your Name" required></div>
+              <div class="mb-3"><input type="email" class="form-control" placeholder="Your Email" required></div>
+              <div class="mb-3"><textarea class="form-control" rows="4" placeholder="Tell me about your project"></textarea></div>
+              <button class="btn btn-primary" type="submit">Send</button>
+            </form>
+            <small class="muted d-block mt-2">Tip: swap this for a real form service (Formspree, Getform) when you’re ready.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 text-center">
+    <div class="container">
+      <div class="small">© <span id="year"></span> HireMaxDigital — Timothy Ogunleye (Max). All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
